@@ -394,6 +394,20 @@ EduLinkUp/
 4. **Open your browser:**
    Navigate to [http://localhost:3000](http://localhost:3000)
 
+
+### 🧠 Development Tips
+
+- Use **Node.js v18+** for compatibility  
+- If port 3000 is busy, run:  
+
+  ```bash
+  PORT=3001 npm run dev
+
+If dependencies break, try:
+rm -rf node_modules package-lock.json
+npm install
+
+
 ### Build for Production
 
 ```bash
